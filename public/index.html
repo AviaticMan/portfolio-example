@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css?v=8">
+</head>
+
+<body>
+    <header class="hero">
+        <img class="hero-image" alt="Banner">
+        <img class="hero-image" alt="" aria-hidden="true">
+
+        <div class="hero-overlay">
+            <h1>Example Photographer</h1>
+            <div class="buttons">
+                <a href="https://example.com" target="_blank" rel="noopener noreferrer">Instagram (example)</a>
+                <a href="mailto:example@example.com">Email</a>
+                <a href="tel:xxx">Call</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="intro"></section>
+
+    <div class="filters">
+        <button class="filter active" data-category="all">All</button>
+        <button class="filter" data-category="aviation">Aviation</button>
+        <button class="filter" data-category="street">Street</button>
+        <button class="filter" data-category="concert">Concert</button>
+        <button class="filter" data-category="film">Film</button>
+        <button class="filter" data-category="other">Other</button>
+    </div>
+
+    <section id="gallery"></section>
+
+    <div id="lightbox">
+        <span id="close">×</span>
+        <img id="lightboxImg" alt="Expanded photograph">
+    </div>
+
+    <script src="script.js?v=8"></script>
+</body>
+</html>
